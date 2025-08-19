@@ -20,6 +20,7 @@ body {
     width: 5vw;
     margin-top: 10%;
     border-radius: 50%;
+    display: flex;
 }
 
 .funcionario {
